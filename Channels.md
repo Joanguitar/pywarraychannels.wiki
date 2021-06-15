@@ -1,4 +1,3 @@
-### Channels
 pywarraychannels.channels
 
 ## Geometric
