@@ -24,7 +24,7 @@ computes the steering vector of the antenna in the direction(s) defined by `dir`
 computes the array factor of the antenna in the direction(s) defined by `dir`.<br/>
 
 ### `set_reduced_codebook(n, overlap = True)`
-Sets the antenna codebook to a reduced codebook of `n` beam-patterns based in the sector beam-pattern design in [repository](https://github.com/Joanguitar/beam-patterns).
+Sets the antenna codebook to a reduced codebook of `n[0]*n[1]` beam-patterns based in the sector beam-pattern design in [repository](https://github.com/Joanguitar/beam-patterns).
 
 **Parameters**:
 * `n` (array_like)<br/>
