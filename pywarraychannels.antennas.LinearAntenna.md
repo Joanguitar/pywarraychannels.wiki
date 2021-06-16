@@ -1,10 +1,10 @@
 ## Definition
-**`antenna = pywarraychannels.antennas.Antenna(N, dir, uncertainty = Static())`**
+**`antenna = pywarraychannels.antennas.LinearAntenna(N, dir = [1, 0, 0], uncertainty = Static())`**
 
 **Parameters**:
 * `N` (int)<br/>
 Number of antenna elements.
-* `dir` (array_like)<br/>
+* `dir` (array_like, optional)<br/>
 3D vector indicating the separation between antenna elements.
 The ii-th antenna element will correspond to the location `ii*np.array(dir)`.
 * `uncertainty` (object, optional)<br/>
