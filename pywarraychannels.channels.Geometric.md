@@ -26,10 +26,13 @@ Builds the channel matrix for the selected rays, to be later considered for meas
 If rays is not a Geometric rays object, then `rays[ii]` must contain the information of the `ii`-th path as a length-7 array_like sorted as (phase, time of flight, power gain (negative for loss), azimuth direction of arrival, elevation direction of arrival, azimuth direction of departure, elevation direction of departure).
 The units are set to degrees, seconds and dBi.
 
-### `measure(mode = "Pairs")`
+### `measure(signal = [np.sqrt(K)], mode = "Pairs")`
 Measures the channel using the antennas codebooks.<br/>
 
 **Parameters**<br/>
+* `signal` (array_like, optinal)<br/>
+Transmitted signal, a signal pulse by default.
+
 * `mode` (string, optinal)<br/>
 `"Pairs"` for measuring all RX-TX codebook pair combinations or `"Sequential"` for measuring the diagonal pair combinations of beam-patterns, in this case the number of beam-patterns on both antenna codebooks must be equal.
 
